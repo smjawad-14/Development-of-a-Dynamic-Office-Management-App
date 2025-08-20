@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "179563953214",
+    "firebase_url": "https://icedepartment-1da19-default-rtdb.firebaseio.com",
+    "project_id": "icedepartment-1da19",
+    "storage_bucket": "icedepartment-1da19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179563953214:android:d766184574c7e6004ce56f",
+        "android_client_info": {
+          "package_name": "com.example.icedepartment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD4oStrG9yJ4HPxtG3IRKubmUyGZchSBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
